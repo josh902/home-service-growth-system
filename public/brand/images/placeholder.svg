@@ -1,0 +1,10 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder — replace with real on-the-job photography">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D4A66"/>
+      <stop offset="1" stop-color="#6C879F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <text x="48" y="752" font-family="system-ui, sans-serif" font-size="22" fill="#F4F1EC" fill-opacity="0.75">Replace with real on-the-job photography</text>
+</svg>
